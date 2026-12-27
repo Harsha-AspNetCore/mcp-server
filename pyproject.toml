@@ -1,0 +1,9 @@
+[project]
+name = "mcp-server"
+version = "0.1.0"
+description = "An MCP server that gives AI apps tools, resources and prompts over meeting summaries."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "mcp>=2.4.1",
+]

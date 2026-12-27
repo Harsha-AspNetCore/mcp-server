@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "meeting-notes": {
+      "type": "stdio",
+      "command": "uv",
+      "args": ["run", "server.py"],
+      "tools": ["*"]
+    }
+  }
+}
